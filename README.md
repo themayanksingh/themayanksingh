@@ -12,4 +12,3 @@ Product designer at **Hyperzod** since 2023. I work AI-first: I set the directio
 
 Based in **Lucknow, India**.
 
-<img src="streak.svg" width="540" alt="GitHub contributions and streaks" />
