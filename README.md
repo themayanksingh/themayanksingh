@@ -12,4 +12,4 @@ Product designer at **Hyperzod** since 2023. I work AI-first: I set the directio
 
 Based in **Lucknow, India**.
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=themayanksingh&theme=transparent&short_numbers=true&date_format=j%20M%5B%20Y%5D&card_width=540&card_height=180" alt="GitHub Streak" /></a>
+<img src="streak.svg" width="540" alt="GitHub contributions and streaks" />
